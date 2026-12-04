@@ -40,7 +40,6 @@ Repository นี้ใช้บันทึกแลปที่ทำในร
 | 07 | [STP](./07-STP) | Spanning Tree Protocol, Root Bridge, Port Roles | Packet Tracer | ✅ |
 | 08 | [Link Aggregation](./08-Link_Arggregation) | EtherChannel (LACP, PAgP), PVST+ | Packet Tracer | ✅ |
 | 09 | [Wireless LAN](./09-Wireless%20LAN) | Standalone AP, Lightweight AP, WLC, DHCP, RADIUS | Packet Tracer | ✅ |
-| 10 | [ApplyLab](./ApplyLab) | แลปประยุกต์รวมเนื้อหาเครือข่าย | Packet Tracer | ✅ |
 
 ---
 
@@ -60,8 +59,7 @@ network-lab-portfolio/
 ├── 06-VTP & Inter-VLAN Routing/
 ├── 07-STP/
 ├── 08-Link_Arggregation/
-├── 09-Wireless LAN/
-└── ApplyLab/
+└── 09-Wireless LAN/
 ```
 
 ---
